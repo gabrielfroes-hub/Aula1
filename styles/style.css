@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: lightpink;
+    color: black;
+    font-family: "Cabin", sans-serif;
+    font-weight: 400;
+}
+
+.cabecalho{
+    background-color: plum;
+    text-align: center;
+    padding: 20px 0 0;
+}
+
+.cabecalho-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    background-color: purple;
+    padding: 5px;
+}
+
+.cabecalho-menu-img{
+    width: 100px;
+    height: auto;
+}
+
+.menu{
+    margin: auto;
+}
+
+.menu a{
+    padding: 20px;
+    text-decoration: none;
+    color: plum;
+    font-weight: bold;
+}
+
+.menu a:hover{
+    background-color: lightpink;
+    color: beige;
+    border-radius: 100px;
+    transition: 350ms ease;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.container-secoes{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.subtitulo{
+    color: black;
+    font-size: 18px;
+}
+
+input[type="radio"], input[type="checkboc"]{
+    accent-color: purple;
+}
+
+input[type="text"], input[type="password"], input[type="date"], input[type="email"]{
+    width: 100%;
+    padding: 7px;
+    border: solid 2px plum;
+    border-radius: 10px;
+    outline: none;
+    background-color: transparent;
+}
+
+input::placeholder{
+    color: plum;
+}
+
+.menu-suspenso{
+    cursor: pointer;
+    width: 30%;
+    height: 30px;
+    background-color: lightpink;
+    border-radius: 10px;
+    outline: none;
+}
+
+.figure-img{
+    width: 200px;
+}
+
+.rodape{
+    background-color: plum;
+    color: black;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-link{
+    color: white;
+    text-decoration: none;
+}
+
+.footer-link:hover{
+    text-decoration: underline;
+}

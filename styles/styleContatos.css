@@ -1,0 +1,47 @@
+@import url('style.css');
+
+fieldset{
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid black;
+}
+
+fieldset label{
+    display: block; 
+    padding-top: 10px;
+}
+
+legend{
+    color: white;
+    padding: 0 8px;
+}
+
+textarea{
+    background-color: transparent;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+}
+
+textarea::placeholder{
+    color: black;
+    padding-left: 5px;
+}
+
+input::placeholder{
+    color: black;
+}
+
+button{
+    background-color: rgb(255, 139, 139);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    font-weight: bold;
+    border: 2px solid black;
+}
